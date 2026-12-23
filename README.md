@@ -29,10 +29,6 @@ AFBİLKO'nun web tarafı: afetzede ve gönüllü rolleri, yardım talebi formu, 
 
 Ortaöğretim öğrencilerine temel siber güvenlik kavramlarını iki mini oyunla öğreten eğitim projesi. Firebase Authentication ile hesap yönetimi ve TextMeshPro arayüzü.
 
-## Diğer Çalışmalar
-
-- **[BSM316 Odev 3](https://github.com/buseguvez/BSM316_Odev3_21640310016_buse_guvez)** — STM32F103 (Bluepill) üzerinde C ile timer kesmeleri, flash bellek yönetimi ve GPIO kontrolü.
-- **[BSM316 Odev 1](https://github.com/buseguvez/bsm316_odev1_21640310016_buse_guvez)** — STM32F103 HAL ile temel GPIO/LED uygulaması.
 
 ## Teknolojiler
 
